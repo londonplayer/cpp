@@ -1,0 +1,11 @@
+# Architecture overview
+- Core model (include/chess/*, src/*): contains Board, Move, GameState.
+  - No graphics dependencies here.
+- Renderer abstraction (include/chess/gui/renderer.hpp)
+  - Concrete implementations: renderer_sfml.cpp (SFML), optionally renderer_sdl.cpp
+- Engine wrapper (include/chess/engine.hpp)
+  - Communicates with external UCI engines (Stockfish) or internal AI module.
+- App (src/app.cpp)
+  - Coordinates model, renderer, input, and engine.
+- Tests (tests/)
+  - Unit and integration tests for model and engine wrapper.

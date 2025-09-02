@@ -1,0 +1,19 @@
+# Build and editor artifacts to ignore
+/build/
+/bin/
+/out/
+/.vscode/
+/.idea/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.log
+# OS files
+.DS_Store
+Thumbs.db
+# Dependency manager directories
+/vcpkg_installed/
+/conanbuildinfo.txt
